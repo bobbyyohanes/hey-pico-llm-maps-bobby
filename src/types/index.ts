@@ -1,0 +1,1 @@
+export interface LlmExtraction { place_name?: string; category?: string; raw?: any; }
